@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligent Campus Information System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Intelligent Campus Information System</h1>
+        <div class="chat-container">
+            <div id="chat-box" class="chat-box">
+                <div class="message bot-message">
+                    <strong>Bot:</strong> Hello! I'm here to help with your campus-related queries. Ask me about academic schedules, facility timings, events, dining, library resources, or administrative procedures.
+                </div>
+            </div>
+            <div class="input-container">
+                <input type="text" id="user-input" placeholder="Type your question here...">
+                <button id="send-button">Send</button>
+            </div>
+        </div>
+        <div class="info-modules">
+            <h2>Information Modules</h2>
+            <ul>
+                <li><a href="#" onclick="quickQuery('academic schedules')">Academic Schedules</a></li>
+                <li><a href="#" onclick="quickQuery('facility timings')">Facility Timings</a></li>
+                <li><a href="#" onclick="quickQuery('campus events')">Campus Events</a></li>
+                <li><a href="#" onclick="quickQuery('dining services')">Dining Services</a></li>
+                <li><a href="#" onclick="quickQuery('library resources')">Library Resources</a></li>
+                <li><a href="#" onclick="quickQuery('administrative procedures')">Administrative Procedures</a></li>
+            </ul>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>

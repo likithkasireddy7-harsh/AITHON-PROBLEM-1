@@ -1,0 +1,30 @@
+{
+  "academic_schedules": {
+    "description": "Academic schedules include class timings, exam schedules, and semester calendars.",
+    "details": "Classes are typically from 8 AM to 5 PM, Monday to Friday. Check the university portal for specific schedules."
+  },
+  "facility_timings": {
+    "library": "Open 24/7 during semester, 8 AM - 10 PM during breaks.",
+    "gym": "6 AM - 10 PM daily.",
+    "cafeteria": "7 AM - 9 PM weekdays, 8 AM - 6 PM weekends."
+  },
+  "campus_events": {
+    "upcoming": [
+      {"name": "Orientation Day", "date": "2023-09-01", "description": "Welcome event for new students."},
+      {"name": "Career Fair", "date": "2023-10-15", "description": "Meet potential employers."}
+    ]
+  },
+  "dining_services": {
+    "description": "Multiple cafeterias and food courts available. Vegetarian and vegan options provided.",
+    "locations": ["Main Cafeteria", "North Campus Dining", "South Campus Food Court"]
+  },
+  "library_resources": {
+    "description": "Access to books, journals, online databases, and study rooms.",
+    "services": ["Book lending", "Research assistance", "Computer labs"]
+  },
+  "administrative_procedures": {
+    "admission": "Apply online via the university website.",
+    "registration": "Register for courses through the student portal.",
+    "fees": "Pay fees online or at the admin office."
+  }
+}
